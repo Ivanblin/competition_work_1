@@ -1,0 +1,207 @@
+@font-face {
+  font-family: 'Mizery';
+  src: url('Misery/MiseryRegular.ttf') format('truetype');
+  font-weight: normal; 
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'It';
+  src: url('ono2oform.ttf') format('truetype');
+  font-weight: normal; 
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'shi2';
+  src: url('cemetery-station.ttf') format('truetype');
+  font-weight: normal; 
+  font-style: normal;
+}
+
+* {
+  margin: 0 auto;
+}
+
+.container {
+  max-width: 1300px;
+}
+
+.block-vizit {
+  background-image: url('222.jpg');
+  background-size: cover;
+  color: aliceblue;
+  font-size: 20px;
+  height: 768px;
+}
+
+.block_box-catalog {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  height: 700px;
+}
+
+.block_box-catalog-item {
+  width: 350px;
+  background-color: #0b75c6;
+  height: 150px;
+  padding: 30px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 30px;
+}
+
+.block_box-catalog-item:hover {
+  background-color: rgba(213, 32, 13, 0.49);
+  box-shadow: 0px 5px 26px 8px rgba(213, 32, 13, 0.49);
+}
+
+.block_box-catalog-item:nth-child(2n):hover {
+  background-color: rgba(5, 4, 24, 0.49);
+  box-shadow: 0px 5px 26px 8px rgba(5, 4, 24, 0.49);
+}
+
+#block_p-one {
+  background-image: url("cat.png");
+  background-size: cover;
+  color: aliceblue;
+  font-size: 20px;
+  /* height: 100vh; */
+  height: 768px;
+  padding-top: 40px;
+}
+
+.block_p-one-group {
+  display: flex;
+}
+
+#block_p-two {
+  background-image: url("11.png");
+  background-size: cover;
+  display: flex;
+  color: aliceblue;
+  font-size: 20px;
+  /* height: 100vh; */
+  height: 768px;
+}
+
+#block_p-one h3, #block_p-two h3 {
+  font-family: 'Mizery';
+  font-size: 80px;
+  color: #d69a00;
+}
+
+#block_p-three {
+  background-image: url("it.png");
+  background-size: cover;
+  display: flex;
+  color: aliceblue;
+  font-size: 20px;
+  /* height: 100vh; */
+  height: 768px;
+}
+
+#block_p-three h3 {
+  font-family: 'It';
+  font-size: 80px;
+  color: #af2632;
+}
+
+#block_p-four {
+  background-image: url("mizeri.png");
+  background-size: cover;
+  background-color: #161213;
+  display: flex;
+  color: aliceblue;
+  font-size: 20px;
+  /* height: 100vh; */
+  height: 768px;
+}
+
+#block_p-four h3 {
+  font-family: 'Mizery';
+  font-size: 80px;
+  color: #af2632;
+}
+
+#block_p-five {
+  background-image: url("shi.jpg");
+  background-size: cover;
+  display: flex;
+  color: aliceblue;
+  font-size: 20px;
+  /* height: 100vh; */
+  height: 768px;
+}
+
+#block_p-five h3 {
+  font-family: 'shi2';
+  font-size: 80px;
+  color: #0b75c6;
+}
+
+h3 {
+  text-align: center;
+  padding-bottom: 30px;
+}
+
+.e2 {
+  font-style: italic;
+}
+
+.block-span_name {
+  font-style: normal;
+  font-weight: bold;
+  padding: 20px 0;
+}
+
+#paragraf_1, #paragraf_4 {
+  width: 50%;
+  padding: 40px 0 40px 0;
+}
+
+#paragraf_2 {
+  width: 40%;
+  padding: 40px 0 40px 0;
+}
+
+#paragraf_3, #paragraf_5 {
+  width: 55%;
+  padding: 40px 0 40px 0;
+}
+
+.block_button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 0;
+  background-color: #000000;
+}
+
+a:link {
+  text-decoration-line: none;
+  color: aliceblue;
+}
+a:visited {
+  color: aliceblue;
+}
+
+.button-yakor {
+  border-radius: 20px;
+  padding: 5px 20px;
+  width: 200px;
+  background-color: #000000;
+  box-shadow: #af2632;
+  color: aliceblue;
+
+}
+
+.button-yakor:hover {
+  background-color: #b30303;
+  color: #000000;
+  box-shadow: 0px 5px 26px 8px rgba(213, 32, 13, 0.49);
+}
